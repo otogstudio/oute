@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#FAF8F5">
-  <title>OUTE&reg; — Made in London</title>
+  <title>OUTE&reg;, Made in London</title>
   <meta name="description" content="A small collection of caps, designed and made in London.">
   <link rel="icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta property="og:title" content="OUTE® — Made in London">
+  <meta property="og:title" content="OUTE®, Made in London">
   <meta property="og:description" content="A small collection of caps, designed and made in London.">
   <meta property="og:image" content="https://oute.co.uk/images/header-logo.svg">
   <meta property="og:url" content="https://oute.co.uk">
@@ -66,9 +66,19 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
-      padding: 1.25rem;
+      padding: 0 1.25rem;
       padding-bottom: calc(1.25rem + env(safe-area-inset-bottom));
+    }
+
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #FAF8F5;
+      width: calc(100% + 2.5rem);
+      margin-left: -1.25rem;
+      padding: 1.25rem 1.25rem 0.75rem;
+      text-align: center;
     }
 
     .content {
@@ -232,13 +242,12 @@
 
     <div class="content">
 
-      <img src="images/oute-logo-header.svg" alt="OUTE" style="display:block;width:150px;margin:0 auto;">
-
-      <div class="divider divider-tagline">Caps reinterpreted from traditional shapes and craft methods.</div>
-
-      <div class="storefront">
-        <p class="storefront-status">Open</p>
-        <p class="storefront-info">Mon–Fri</p>
+      <div class="sticky-header">
+        <img src="images/oute-logo-header.svg" alt="OUTE" style="display:block;width:150px;margin:0 auto;">
+        <div class="storefront">
+          <p class="storefront-status">Open</p>
+          <p class="storefront-info">Mon to Fri</p>
+        </div>
       </div>
 
       <div class="divider">Twill Cap</div>
@@ -249,12 +258,14 @@
         <span class="gallery-counter" id="caps-counter">1 / 6</span>
       </div>
 
+      <div style="width:60%;height:1px;background:#3B2314;opacity:0.15;margin:0 auto;"></div>
+
       <div class="product-description">
         <p>This cap takes its shape from traditional cycling and cricket caps, reinterpreted into something more casual and everyday. It's tailored, fully lined inside, and cut from a heavier weight cotton twill. It ages beautifully. The cloth softens, the colours settle, and the cap becomes entirely yours over time. Available in two colours and two sizes: S/M and M/L.</p>
-        <p class="enquire-link">Enquire via <a href="mailto:oute.co.uk@gmail.com?subject=Enquiry%20—%20Twill%20Cap">Email</a> / <a href="https://www.instagram.com/oute.london">Instagram</a></p>
+        <p class="enquire-link">Enquire via <a href="mailto:oute.co.uk@gmail.com?subject=Enquiry%20Twill%20Cap">Email</a> / <a href="https://www.instagram.com/oute.london">Instagram</a></p>
       </div>
 
-      
+      <div class="divider">About</div>
 
       <div class="footer">
         <p>OUTE makes caps in London. Each one starts with a traditional shape that we reinterpret. Made in small quantities in a family-run atelier, using fine materials. We work with a small number of makers who share our standards and values.</p>
@@ -350,7 +361,7 @@
 
         if (isOpen) {
           status.textContent = 'Open';
-          info.textContent = 'Mon–Fri';
+          info.textContent = 'Mon to Fri';
         } else {
           status.textContent = 'Closed';
           info.textContent = 'Opens Monday';
