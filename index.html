@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#FAF8F5">
   <title>OUTE&reg; — Made in London</title>
-  <meta name="description" content="A small collection of caps and goods, designed and made in London.">
+  <meta name="description" content="A small collection of caps, designed and made in London.">
   <link rel="icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta property="og:title" content="OUTE® — Made in London">
-  <meta property="og:description" content="A small collection of caps and goods, designed and made in London.">
+  <meta property="og:description" content="A small collection of caps, designed and made in London.">
   <meta property="og:image" content="https://oute.co.uk/images/header-logo.svg">
   <meta property="og:url" content="https://oute.co.uk">
   <meta property="og:type" content="website">
@@ -234,7 +234,7 @@
 
       <img src="images/oute-logo-header.svg" alt="OUTE" style="display:block;width:150px;margin:0 auto;">
 
-      <div class="divider divider-tagline">Caps and goods, reinterpreted from traditional shapes and craft methods.</div>
+      <div class="divider divider-tagline">Caps reinterpreted from traditional shapes and craft methods.</div>
 
       <div class="storefront">
         <p class="storefront-status">Open</p>
@@ -254,23 +254,10 @@
         <p class="enquire-link">Enquire via <a href="mailto:oute.co.uk@gmail.com?subject=Enquiry%20—%20Twill%20Cap">Email</a> / <a href="https://www.instagram.com/oute.london">Instagram</a></p>
       </div>
 
-      <div class="divider">Pewter Button</div>
-
-      <!-- Buttons gallery -->
-      <div class="gallery-wrap" id="gallery-buttons">
-        <img class="hero-image" id="buttons-img" src="images/oute-button-0.webp" alt="" loading="lazy" width="896" height="1195">
-        <span class="gallery-counter" id="buttons-counter" style="color:#3B2314;opacity:0.4;">1 / 2</span>
-      </div>
-
-      <div class="product-description">
-        <p>Each button is one of a kind, sand-cast by hand from lead-free English pewter with carefully set stones. 2cm in diameter. Made to replace the top button on a favourite shirt or jacket, or anywhere you see fit. Made to order.</p>
-        <p class="enquire-link">Enquire via <a href="mailto:oute.co.uk@gmail.com?subject=Enquiry%20—%20Pewter%20Button">Email</a> / <a href="https://www.instagram.com/oute.london">Instagram</a></p>
-      </div>
-
-      <div class="divider">About</div>
+      
 
       <div class="footer">
-        <p>OUTE makes caps and goods in London. Each piece starts with a traditional shape or detail that we reinterpret. Made in small quantities in a family-run atelier, using fine materials. We also work with a small number of makers who share our standards and values.</p>
+        <p>OUTE makes caps in London. Each one starts with a traditional shape that we reinterpret. Made in small quantities in a family-run atelier, using fine materials. We work with a small number of makers who share our standards and values.</p>
         <p>New pieces are released as they're ready.</p>
         <p>All orders are placed directly with us.<br>To enquire, purchase, or just say hello, reach us via <a href="mailto:oute.co.uk@gmail.com">Email</a> or <a href="https://www.instagram.com/oute.london">Instagram</a>.</p>
         <img src="images/footer-logo.svg" alt="OUTE" style="display:block;width:50px;height:50px;margin:1.25rem auto 0;">
@@ -336,33 +323,7 @@
       addSwipe(wrap, function () { go(-1); }, function () { go(1); });
     })();
 
-    // Buttons gallery
-    (function () {
-      const wrap = document.getElementById('gallery-buttons');
-      const img = document.getElementById('buttons-img');
-      const counter = document.getElementById('buttons-counter');
-
-      const sources = [
-        'images/oute-button-0.webp',
-        'images/oute-button-1.webp'
-      ];
-
-      let current = 0;
-
-      function go(dir) {
-        current = (current + dir + sources.length) % sources.length;
-        img.src = sources[current];
-        counter.textContent = (current + 1) + ' / ' + sources.length;
-      }
-
-      wrap.addEventListener('click', function (e) {
-        const rect = wrap.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        go(x < rect.width / 2 ? -1 : 1);
-      });
-
-      addSwipe(wrap, function () { go(-1); }, function () { go(1); });
-    })();
+    
 
     // Live London clock
     (function () {
